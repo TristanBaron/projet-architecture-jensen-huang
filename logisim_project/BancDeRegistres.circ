@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project source="5.0.0" version="1.0">
-  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+<project source="4.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v4.0.0(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
     <tool name="Splitter">
@@ -74,14 +74,13 @@
       <a name="width" val="32"/>
     </tool>
   </lib>
-  <lib desc="#FPArithmetic" name="4"/>
-  <lib desc="#Memory" name="5">
+  <lib desc="#Memory" name="4">
     <tool name="Register">
       <a name="width" val="32"/>
     </tool>
   </lib>
-  <lib desc="#I/O" name="6"/>
-  <lib desc="#Base" name="7">
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6">
     <tool name="Text Tool">
       <a name="font" val="SansSerif plain 12"/>
     </tool>
@@ -92,26 +91,9 @@
     <a name="simlimit" val="1000"/>
     <a name="simrand" val="0"/>
   </options>
-  <mappings>
-    <tool map="Button2" name="Menu Tool"/>
-    <tool map="Button3" name="Menu Tool"/>
-    <tool map="Ctrl Button1" name="Menu Tool"/>
-  </mappings>
+  <mappings/>
   <toolbar>
-    <tool name="Poke Tool"/>
-    <tool name="Edit Tool"/>
-    <tool name="Text Tool">
-      <a name="font" val="SansSerif plain 12"/>
-    </tool>
     <sep/>
-    <tool name="Pin"/>
-    <tool name="Pin">
-      <a name="facing" val="west"/>
-      <a name="type" val="output"/>
-    </tool>
-    <tool name="NOT Gate"/>
-    <tool name="AND Gate"/>
-    <tool name="OR Gate"/>
   </toolbar>
   <circuit name="BancRegistre">
     <a name="appearance" val="custom"/>
@@ -643,35 +625,35 @@
       <a name="enable" val="false"/>
       <a name="select" val="3"/>
     </comp>
-    <comp lib="5" loc="(580,1060)" name="Register">
+    <comp lib="4" loc="(580,1060)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="5" loc="(580,370)" name="Register">
+    <comp lib="4" loc="(580,370)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="5" loc="(580,600)" name="Register">
+    <comp lib="4" loc="(580,600)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="5" loc="(580,830)" name="Register">
+    <comp lib="4" loc="(580,830)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="5" loc="(780,1060)" name="Register">
+    <comp lib="4" loc="(780,1060)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="5" loc="(780,370)" name="Register">
+    <comp lib="4" loc="(780,370)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="5" loc="(780,600)" name="Register">
+    <comp lib="4" loc="(780,600)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="5" loc="(780,830)" name="Register">
+    <comp lib="4" loc="(780,830)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="32"/>
     </comp>
